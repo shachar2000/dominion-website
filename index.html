@@ -1,345 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Dominion - Four factions. One survivor.">
-
-    <title>Dominion</title>
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DOMINION – twelve ages, one war</title>
+<meta name="description" content="A squad shooter for Android. Lead three fighters from all of history, steal the enemy Core and carry it home.">
+<meta name="theme-color" content="#0B0D0F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DOMINION – twelve ages, one war">
+<meta property="og:description" content="Lead three fighters from all of history. Steal the enemy Core. Carry it home.">
+<meta property="og:url" content="https://shachar2000.github.io/dominion-website/">
+<meta property="og:image" content="https://shachar2000.github.io/dominion-website/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="preload" href="assets/fonts/barlow-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20">
 </head>
-
 <body>
 
-<nav>
-    <div class="logo">DOMINION</div>
+<header class="bar">
+  <a class="brand" href="#top"><img src="assets/img/tear.png" alt="" width="14" height="30">DOMINION</a>
+  <nav aria-label="Page">
+    <a href="#fighters">Fighters</a>
+    <a href="#strongholds">Strongholds</a>
+    <a href="#world">World</a>
+    <a href="#new">New</a>
+  </nav>
+  <a class="button small" href="#download">Get the game</a>
+</header>
 
-    <div class="nav-links">
-        <a href="#about">ABOUT</a>
-        <a href="#gameplay">GAMEPLAY</a>
-        <a href="#download">DOWNLOAD</a>
+<main id="top">
+
+<section class="hero" aria-label="Dominion">
+  <div class="scene">
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/key-tall.webp">
+      <img class="fill" src="assets/img/key-wide.webp" alt="" fetchpriority="high">
+    </picture>
+    <video class="fill" muted loop playsinline preload="none" data-wide="assets/video/key-wide.mp4" data-tall="assets/video/key-tall.mp4" aria-hidden="true"></video>
+    <h1>DOMINION</h1>
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/key-tall-fighters.webp">
+      <img class="fill fighters-front" src="assets/img/key-wide-fighters.webp" alt="Fighters from twelve ages stand under a tear in the evening sky: a legionary, a samurai, a knight, a soldier of today, a trooper of 2140 and others." fetchpriority="high">
+    </picture>
+    <canvas class="fill" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero-text">
+    <p class="lead">The sky tore open.<br>Every age fell through.</p>
+    <div class="actions">
+      <a class="button" href="#download">Download for Android</a>
+      <button class="button quiet" type="button" data-trailer><span class="play" aria-hidden="true"></span>Watch the trailer</button>
     </div>
-</nav>
-
-
-<!-- HERO -->
-<section class="hero">
-
-    <div class="hero-overlay"></div>
-
-    <div class="hero-content">
-
-        <div class="alpha-badge">
-            IN DEVELOPMENT
-        </div>
-
-        <h1>DOMINION</h1>
-
-        <h2>FOUR FACTIONS. ONE SURVIVOR.</h2>
-
-        <p>
-            Lead your squad into the abandoned frontier.
-            Steal enemy Cores. Deliver them home.
-            Outlast everyone.
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="#about" class="button primary">
-                DISCOVER DOMINION
-            </a>
-
-            <a href="#download" class="button primary">
-                DOWNLOAD ANDROID
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="scroll">
-        SCROLL TO EXPLORE
-        <span>↓</span>
-    </div>
-
+  </div>
 </section>
 
-
-<!-- ABOUT -->
-<section id="about" class="intro">
-
-    <div class="section-label">
-        THE FRONTIER
-    </div>
-
-    <h2>ENTER THE BATTLEFIELD</h2>
-
-    <p>
-        Four factions enter the frontier, each commanding a squad
-        of three heroes. Fight across the battlefield, raid enemy
-        positions and bring their Cores back to your base.
-    </p>
-
+<section class="goal wrap" id="goal">
+  <h2>Take their Core.<br>Bring it home.</h2>
+  <p class="intro">Four squads, one map. Every squad guards a Core in its stronghold. Deliver an enemy Core and that squad is out of the match for good. The last squad wins.</p>
+  <ol class="steps">
+    <li><video muted loop playsinline preload="none" data-src="steal" poster="assets/img/v-steal.webp" aria-hidden="true"></video><h3>Steal</h3><p>Break into a stronghold and grab the Core.</p></li>
+    <li><video muted loop playsinline preload="none" data-src="carry" poster="assets/img/v-carry.webp" aria-hidden="true"></video><h3>Carry</h3><p>You are slower now, and everybody wants you. Throw it to a mate if they get close.</p></li>
+    <li><video muted loop playsinline preload="none" data-src="deliver" poster="assets/img/v-deliver.webp" aria-hidden="true"></video><h3>Deliver</h3><p>Hold your own pad until the ring is full. One squad less.</p></li>
+  </ol>
 </section>
 
-
-<!-- BATTLEFIELD -->
-<section class="wide-shot">
-
-    <img src="assets/images/battlefield.jpg"
-         alt="Dominion battlefield">
-
-    <div class="image-caption">
-        <span>01 / THE FRONTIER</span>
-        <h2>A BATTLEFIELD BUILT FOR WAR</h2>
-
-        <p>
-            Move across open terrain, settlements and fortified
-            faction bases while deciding when to attack,
-            defend or hunt for opportunities.
-        </p>
+<section class="roster" id="fighters">
+  <div class="wrap">
+    <h2>Twelve fighters.<br>2,600 years.</h2>
+    <p class="intro">Pick any three. You are one of them, the other two fight beside you, and a tap puts you in another body.</p>
+  </div>
+  <div class="stage wrap" aria-live="polite">
+    <img class="figure" alt="" width="1000" height="1250">
+    <div class="card">
+      <p class="when"></p>
+      <h3></h3>
+      <p class="says"></p>
+      <div class="gun"><img alt="" width="640" height="220" loading="lazy"><span></span></div>
+      <dl class="stats"></dl>
+      <dl class="powers"></dl>
     </div>
-
+  </div>
+  <div class="rail" role="group" aria-label="Choose a fighter"></div>
 </section>
 
-
-<!-- SQUAD -->
-<section id="gameplay" class="game-section">
-
-    <div class="game-image">
-        <img src="assets/images/squad.jpg"
-             alt="Dominion squad">
-    </div>
-
-    <div class="game-copy">
-
-        <span>02 / YOUR SQUAD</span>
-
-        <h2>COMMAND THREE HEROES</h2>
-
-        <p>
-            Your faction enters battle with Fighter, Scout and Guardian.
-            Take direct control of one hero while the others fight
-            alongside you.
-        </p>
-
-        <p>
-            Switch between them instantly and take control wherever
-            you're needed most.
-        </p>
-
-    </div>
-
+<section class="holds" id="strongholds">
+  <div class="wrap">
+    <h2>Four strongholds.<br>Four ages.</h2>
+    <p class="intro">People work here, guards walk the walls, fires burn. They notice you. When a squad falls, its age turns to ash.</p>
+  </div>
+  <div class="fronts">
+    <article style="--team:#3F8CFF" tabindex="0"><video muted loop playsinline preload="none" data-src="rome" poster="assets/img/v-rome.webp" aria-hidden="true"></video><div><h3>Rome</h3><p>White stone, blue banners, a temple behind the gate.</p></div></article>
+    <article style="--team:#FF4757" tabindex="0"><video muted loop playsinline preload="none" data-src="kyoto" poster="assets/img/v-kyoto.webp" aria-hidden="true"></video><div><h3>Kyoto</h3><p>Black timber, red cloth and a watchtower.</p></div></article>
+    <article style="--team:#2FD39A" tabindex="0"><video muted loop playsinline preload="none" data-src="trench" poster="assets/img/v-trench.webp" aria-hidden="true"></video><div><h3>The Trench</h3><p>Mud, planks and sandbags. It is always 1917.</p></div></article>
+    <article style="--team:#FFB21F" tabindex="0"><video muted loop playsinline preload="none" data-src="outpost" poster="assets/img/v-outpost.webp" aria-hidden="true"></video><div><h3>The Outpost</h3><p>Steel, light and machines from 2140.</p></div></article>
+  </div>
 </section>
 
-
-<!-- COMBAT -->
-<section class="game-section reverse">
-
-    <div class="game-image">
-        <img src="assets/images/combat.jpg"
-             alt="Dominion combat">
+<section class="world" id="world">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="world-text wrap">
+    <h2>The world goes on without you.</h2>
+    <p class="intro">The sun sets during a match. Rain comes over the hills, lamps go on, travellers cross the road, birds fly up when you shoot. Turn the clock.</p>
+    <div class="clock">
+      <output for="hour">18:40</output>
+      <input id="hour" type="range" min="0" max="7" step="0.01" value="5" aria-label="Time of day">
+      <button class="button quiet small" type="button" aria-pressed="false" data-rain>Rain</button>
     </div>
-
-    <div class="game-copy">
-
-        <span>03 / COMBAT</span>
-
-        <h2>FIGHT AS A TEAM</h2>
-
-        <p>
-            Push enemy positions with your squad, defend your territory
-            and coordinate your heroes as the fight moves across
-            the frontier.
-        </p>
-
-    </div>
-
+  </div>
 </section>
 
-
-<!-- WEAPONS -->
-<section class="weapons">
-
-    <div class="section-heading">
-
-        <span>04 / COMBAT STYLES</span>
-
-        <h2>CHOOSE YOUR ENGAGEMENT</h2>
-
-    </div>
-
-    <div class="weapon-grid">
-
-        <div class="weapon-card">
-
-            <img src="assets/images/ar.jpg"
-                 alt="Fighter assault rifle">
-
-            <div class="weapon-info">
-
-                <span>FIGHTER</span>
-
-                <h3>ASSAULT RIFLE</h3>
-
-                <p>
-                    Engage enemies at medium range and push
-                    directly into contested territory.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <div class="weapon-card">
-
-            <img src="assets/images/sniper.jpg"
-                 alt="Scout sniper rifle">
-
-            <div class="weapon-info">
-
-                <span>SCOUT</span>
-
-                <h3>SNIPER RIFLE</h3>
-
-                <p>
-                    Control long sightlines and eliminate
-                    enemies from a distance.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
+<section class="fresh wrap" id="new">
+  <h2>New in 0.20</h2>
+  <div class="news">
+    <article class="big"><video muted loop playsinline preload="none" data-src="climb" poster="assets/img/v-climb.webp" aria-hidden="true"></video><h3>Climb</h3><p>Walls up to three metres. Jump at the edge and pull yourself up.</p></article>
+    <article><video muted loop playsinline preload="none" data-src="window" poster="assets/img/v-window.webp" aria-hidden="true"></video><h3>Through the window</h3><p>Every open window is a way in, or a way out.</p></article>
+    <article><video muted loop playsinline preload="none" data-src="sights" poster="assets/img/v-sights.webp" aria-hidden="true"></video><h3>Free sights</h3><p>All twelve weapons now show you what you aim at.</p></article>
+    <article class="big"><video muted loop playsinline preload="none" data-src="run" poster="assets/img/v-run.webp" aria-hidden="true"></video><h3>Natural movement, calm camera</h3><p>Legs run where you go, eyes stay where you aim, and the picture no longer shakes when you walk.</p></article>
+  </div>
 </section>
 
-
-<!-- SUPPLY DROP -->
-<section class="event-section">
-
-    <img src="assets/images/supply-drop.jpg"
-         alt="Dominion supply drop">
-
-    <div class="event-overlay"></div>
-
-    <div class="event-copy">
-
-        <span>05 / WORLD EVENTS</span>
-
-        <h2>FIGHT FOR THE DROP</h2>
-
-        <p>
-            Supply Drops create temporary objectives across the map.
-            Reach the crate, secure it and gain an advantage
-            before another faction gets there first.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- VICTORY -->
-<section class="victory-section">
-
-    <div class="victory-copy">
-
-        <span>06 / THE OBJECTIVE</span>
-
-        <h2>OUTLAST EVERYONE.</h2>
-
-        <p>
-            Raid enemy bases, steal their Cores and deliver them
-            to your own territory. Survive the fight and take
-            control of the frontier.
-        </p>
-
-    </div>
-
-    <div class="victory-image">
-
-        <img src="assets/images/victory.jpg"
-             alt="Dominion victory">
-
-    </div>
-
-</section>
-
-
-<!-- DOWNLOAD -->
-<section id="download" class="download-section">
-
-    <div class="section-label">
-        PRIVATE ALPHA
-    </div>
-
-    <h2>CHOOSE YOUR PLATFORM</h2>
-
-    <p>
-        Dominion is currently in development.
-        The first private alpha is available on Android.
-    </p>
-
-    <div class="platform-downloads">
-
-        <div class="platform-card available">
-            <div class="platform-name">ANDROID</div>
-
-            <a
-                href="https://drive.google.com/file/d/1FO2-xfQ83mLikacSGQAodMSUe1e3ttSe/view"
-                class="android-download"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                DOWNLOAD FOR ANDROID
-                <span>PRIVATE ALPHA</span>
-            </a>
-
-            <div class="version">
-                v0.20.0
-            </div>
-        </div>
-
-        <div class="platform-card">
-            <div class="platform-name">WINDOWS</div>
-
-            <div class="download-disabled">
-                DOWNLOAD FOR WINDOWS
-                <span>COMING SOON</span>
-            </div>
-        </div>
-
-        <div class="platform-card">
-            <div class="platform-name">iOS</div>
-
-            <div class="download-disabled">
-                DOWNLOAD FOR iOS
-                <span>COMING SOON</span>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-
-<footer>
-
-    <div class="footer-logo">
-        DOMINION
-    </div>
-
+<section class="phone">
+  <div class="wrap">
     <div>
-        © 2026 Dominion
+      <h2>Made for your phone.</h2>
+      <p class="intro">This is a real match, as you see it. Play online in free for all or two against two, or practise offline whenever you like. Boot Camp teaches you the rest in four minutes.</p>
     </div>
+    <div class="device"><video muted loop playsinline preload="none" data-src="match" poster="assets/img/v-match.webp" aria-label="A match with the touch controls on the screen"></video></div>
+  </div>
+</section>
 
-</footer>
+<section class="get" id="download">
+  <div class="wrap">
+    <div class="get-main">
+      <h2>Join the war.</h2>
+      <a class="android-download button large" href="https://drive.google.com/file/d/1FO2-xfQ83mLikacSGQAodMSUe1e3ttSe/view" target="_blank" rel="noopener noreferrer">Download for Android</a>
+      <div class="facts"><div class="version">v0.20.0</div><span>about 240 MB</span><span>Android 8 or newer</span><span>Private alpha</span></div>
+      <ol class="install">
+        <li>Tap the button and download the file from Google Drive.</li>
+        <li>Open it. Android asks once if it may install apps from here: allow it.</li>
+        <li>Already playing? Install over the old version. Your progress stays.</li>
+      </ol>
+      <p class="later">Windows and iOS: coming soon.</p>
+    </div>
+    <figure class="qr"><svg role="img" aria-label="QR code of this page" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 39 39" shape-rendering="crispEdges"><path fill="#fff" d="M-3-3h39v39h-39z"/><path fill="#0B0D0F" d="M0 0h7v1h-7zM8 0h1v1h-1zM10 0h2v1h-2zM14 0h2v1h-2zM17 0h2v1h-2zM23 0h1v1h-1zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM16 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h5v1h-5zM17 2h1v1h-1zM19 2h5v1h-5zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h5v1h-5zM14 3h1v1h-1zM18 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM17 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM16 5h1v1h-1zM18 5h3v1h-3zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h8v1h-8zM23 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h6v1h-6zM17 8h1v1h-1zM20 8h10v1h-10zM32 8h1v1h-1zM0 9h2v1h-2zM7 9h3v1h-3zM11 9h1v1h-1zM13 9h5v1h-5zM22 9h2v1h-2zM25 9h1v1h-1zM29 9h3v1h-3zM1 10h1v1h-1zM6 10h1v1h-1zM11 10h1v1h-1zM15 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h4v1h-4zM29 10h1v1h-1zM31 10h1v1h-1zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM11 11h2v1h-2zM14 11h8v1h-8zM25 11h1v1h-1zM31 11h1v1h-1zM0 12h2v1h-2zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM13 12h3v1h-3zM17 12h1v1h-1zM20 12h2v1h-2zM24 12h1v1h-1zM26 12h1v1h-1zM28 12h2v1h-2zM0 13h2v1h-2zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM12 13h2v1h-2zM16 13h1v1h-1zM18 13h1v1h-1zM23 13h1v1h-1zM0 14h5v1h-5zM6 14h1v1h-1zM8 14h5v1h-5zM14 14h1v1h-1zM16 14h3v1h-3zM20 14h1v1h-1zM22 14h6v1h-6zM31 14h1v1h-1zM1 15h2v1h-2zM7 15h1v1h-1zM10 15h2v1h-2zM13 15h2v1h-2zM17 15h1v1h-1zM19 15h4v1h-4zM25 15h2v1h-2zM0 16h1v1h-1zM2 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM19 16h3v1h-3zM24 16h1v1h-1zM26 16h1v1h-1zM28 16h1v1h-1zM31 16h1v1h-1zM2 17h1v1h-1zM4 17h2v1h-2zM7 17h2v1h-2zM11 17h1v1h-1zM14 17h3v1h-3zM18 17h1v1h-1zM20 17h4v1h-4zM29 17h3v1h-3zM0 18h1v1h-1zM2 18h2v1h-2zM5 18h2v1h-2zM9 18h3v1h-3zM14 18h4v1h-4zM23 18h3v1h-3zM27 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM0 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM17 19h2v1h-2zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h3v1h-3zM31 19h2v1h-2zM2 20h2v1h-2zM5 20h4v1h-4zM10 20h1v1h-1zM12 20h1v1h-1zM15 20h3v1h-3zM19 20h1v1h-1zM21 20h1v1h-1zM26 20h1v1h-1zM28 20h2v1h-2zM0 21h1v1h-1zM2 21h1v1h-1zM7 21h2v1h-2zM10 21h1v1h-1zM13 21h1v1h-1zM17 21h2v1h-2zM23 21h1v1h-1zM25 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM2 22h3v1h-3zM6 22h5v1h-5zM13 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM22 22h2v1h-2zM29 22h3v1h-3zM2 23h3v1h-3zM7 23h2v1h-2zM12 23h2v1h-2zM15 23h3v1h-3zM19 23h4v1h-4zM25 23h2v1h-2zM0 24h2v1h-2zM4 24h1v1h-1zM6 24h5v1h-5zM12 24h2v1h-2zM17 24h1v1h-1zM21 24h1v1h-1zM24 24h5v1h-5zM31 24h1v1h-1zM8 25h2v1h-2zM11 25h2v1h-2zM15 25h1v1h-1zM20 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h2v1h-2zM0 26h7v1h-7zM8 26h5v1h-5zM14 26h5v1h-5zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM12 27h2v1h-2zM16 27h2v1h-2zM21 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM18 28h5v1h-5zM24 28h6v1h-6zM32 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM9 29h1v1h-1zM11 29h2v1h-2zM16 29h1v1h-1zM18 29h1v1h-1zM24 29h1v1h-1zM26 29h3v1h-3zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM9 30h3v1h-3zM13 30h2v1h-2zM16 30h3v1h-3zM21 30h4v1h-4zM26 30h3v1h-3zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM17 31h2v1h-2zM20 31h6v1h-6zM0 32h7v1h-7zM8 32h3v1h-3zM12 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM19 32h1v1h-1zM21 32h1v1h-1zM23 32h2v1h-2zM26 32h1v1h-1zM32 32h1v1h-1z"/></svg><figcaption>On a computer? Scan this with your phone.</figcaption></figure>
+  </div>
+</section>
 
+</main>
+
+<footer class="wrap"><span class="brand"><img src="assets/img/tear.png" alt="" width="14" height="30">DOMINION</span><span>© 2026 Dominion. All pictures are from the game.</span></footer>
+
+<dialog class="trailer" aria-label="Trailer"><video controls playsinline preload="none" poster="assets/img/v-trailer.webp" data-film="assets/video/trailer.mp4"></video><button type="button" class="button quiet small" data-close>Close</button></dialog>
+
+<script src="fighters.js?v=20"></script>
+<script src="site.js?v=20"></script>
 </body>
 </html>
