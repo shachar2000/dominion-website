@@ -1,6 +1,6 @@
 {
-  "latestVersion": "0.19.0",
-  "minimumVersion": "0.19.0",
-  "networkProtocol": 15,
+  "latestVersion": "0.20.0",
+  "minimumVersion": "0.20.0",
+  "networkProtocol": 16,
   "updatePage": "https://shachar2000.github.io/dominion-website/#download"
 }
